@@ -30,3 +30,4 @@
 | url         | string    | required              |
 | date        | date      |                       |
 
+`board` refers to `boards`
