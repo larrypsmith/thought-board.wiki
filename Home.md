@@ -1,0 +1,11 @@
+Welcome to the thought-board wiki!
+
+# Thought-Board Design Documents
+
+Thought-Board Live link will be here
+
+* [Schema]
+* [Sample State]
+* [Backend Routes]
+* [Frontend Routes]
+* [MVP List]
