@@ -4,7 +4,7 @@ Welcome to the thought-board wiki!
 
 Thought-Board Live link will be here
 
-* [Schema]
+* [Schema](https://github.com/larrypsmith/thought-board/wiki/Schema)
 * [Sample State]
 * [Backend Routes]
 * [Frontend Routes]
