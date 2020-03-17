@@ -7,5 +7,5 @@ Thought-Board Live link will be here
 * [Schema](https://github.com/larrypsmith/thought-board/wiki/Schema)
 * [Sample State](https://github.com/larrypsmith/thought-board/wiki/Sample-State)
 * [Backend Routes](https://github.com/larrypsmith/thought-board/wiki/Backend-Routes)
-* [Frontend Routes]
+* [Frontend Routes](https://github.com/larrypsmith/thought-board/wiki/Frontend-Routes)
 * [MVP List]
