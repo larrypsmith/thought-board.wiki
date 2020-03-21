@@ -12,7 +12,6 @@ Thought-Board is a website for users to create virtual thought organization boar
 * logged in users can create a board from their user show page.
 * users can delete boards that they made.
 * users can invite other users to their board.
-* users can navigate around the board using their mouse
 
 ### 3. Image Objects
 * users can add image objects to boards they’re a part of by uploading from their device or using a link from the web.
